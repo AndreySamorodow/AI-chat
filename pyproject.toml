@@ -1,0 +1,14 @@
+[project]
+name = "ai-online"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiosqlite>=0.21.0",
+    "fastapi>=0.123.8",
+    "g4f>=6.6.7",
+    "ollama>=0.6.1",
+    "sqlalchemy>=2.0.44",
+    "uvicorn>=0.38.0",
+]
